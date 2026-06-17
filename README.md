@@ -1,4 +1,4 @@
-# DeepThought Assignment 2026
+# DeepThought 
 
 Candidate: Utkarsh Upadhyay
 
